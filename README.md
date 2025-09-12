@@ -65,14 +65,3 @@ Live Demo: Streamlit App
 Detailed Report: Report.pdf
 
 
-
----
-
-### ⚡ Recruiter ek hi glance me dekh lega:
-- Problem → Solution → Impact  
-- Tech Stack  
-- How to run  
-- Screenshot/diagram  
-
----
-
